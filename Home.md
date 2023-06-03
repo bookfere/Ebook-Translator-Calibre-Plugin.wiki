@@ -1,7 +1,38 @@
+# Ebook Translator (A Calibre plugin)
+
 ![Ebook Translator Calibre Plugin](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/raw/master/images/logo.png)
+
+---
+
+## Features
+
+* Support languages supported by the selected translation engine (e.g. Google Translate supports 134 languages)
+* Support multiple translation engines, including Google Translate, ChatGPT, and DeepL
+* Support for custom translation engines (you can configure to parse response in JSON or XML format)
+* Support all ebook formats supported by Calibre (48 input formats, 20 output formats)
+* Support to translate more than one ebooks. The translation process of each book is carried out simultaneously without affecting one another
+* Support caching translated content, with no need to re-translate after request failure or network interruption
+* Provide a large number of customization settings, such as saving translated ebooks to Calibre library or designated location
 
 ![Translation illustration](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/raw/master/images/sample-en.png)
 
 ---
 
-[English](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/English) · [简体中文](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/简体中文) · [正體中文](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/正體中文)
+## Manual
+
+* [English](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/English)
+* [简体中文](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/简体中文)
+* [正體中文](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/正體中文)
+
+---
+
+## License
+
+[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)
+
+---
+
+* GitHub: [https://github.com/bookfere/Ebook-Translator-Calibre-Plugin](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin)
+* MobileRead: [https://www.mobileread.com/forums/showthread.php?t=353052](https://www.mobileread.com/forums/showthread.php?t=353052)
+* Release: [https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/releases](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/releases)
+* Donate: [https://www.paypal.com/paypalme/bookfere](https://www.paypal.com/paypalme/bookfere)
