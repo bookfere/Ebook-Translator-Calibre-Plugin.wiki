@@ -1,0 +1,110 @@
+### Setting
+
+__[ Output Path ]__
+
+* __Library__ [default]: After the ebook is translated, it will be placed in Calibre library
+* __Path__: After the ebook is translated, it will be stored in specified directory
+
+Why can't I find the translated ebooks? On Windows, there is a feature called "__[Storage Sense](https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5#ID0EBD=Windows_11)__" that may cause this problem, as it automatically cleans up temporary files of long-running programs. You can try turning it off or specifying a directory to store temporary files for Calibre using its environment variable `CALIBRE_TEMP_DIR`.
+
+__[ Translation Engine ]__
+
+* __Google (Free)__ [default]: Free translation engine
+* __Google (Basic)__: API key or JSON key file required ([obtain](https://console.cloud.google.com/apis/credentials))
+* __Google (Advanced)__: Project ID and JSON key file required ([obtain](https://console.cloud.google.com/apis/credentials))
+* __ChatGPT__: API key required ([obtain](https://platform.openai.com/account/api-keys))
+* __DeepL__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
+* __DeepL (Pro)__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
+* __DeepL (Free)__: Free translation engine (unstable)
+* __Youdao__: APP key and secret required ([obtain](https://ai.youdao.com/console/#/app-overview/create-application))
+* __Baidu__: APP id and key required ([obtain](https://api.fanyi.baidu.com/register))
+* __[Custom]__: Customize your own translation engine
+
+Except for Google(Free) and DeepL(Free), who does not require an API key, other built-in translation engines require you to register a corresponding account and pay to obtain an API key.
+
+If you intend to use a JSON key file with the Google translation engine, you will also need to install the __[Google Cloud CLI](https://cloud.google.com/sdk/docs/install-sdk)__ on your operating system and ensure that the `gcloud` command is working properly to log in to your Google account. For more information, please refer to the __[Google Cloud Translate documentation](https://cloud.google.com/translate/docs/setup)__.
+
+If you opt for a paid translation engine, we recommend you to refer to its official documentation for pricing rules. For example, ChatGPT uses its official tool, __[Tokenizer](https://platform.openai.com/tokenizer)__, to estimate the number of tokens required to translate a given amount of text in order to provide a cost estimate.
+
+You can click the __[Test]__ button to test the selected translation engine. If translation engine provides quota information, it will be displayed at the bottom of Test Translation Engine window.
+
+Click the __[Custom]__ button, you will enter the "Custom Translation Engine" interface, where you can add, delete and configure a translation engine.
+
+The data to configure a custom translation engine is in JSON format. Each time you add a new custom translation engine, a data template, as shown below, will be displayed for your reference:
+
+<pre><code>{
+    "name": "New Engine - 36e05",
+    "languages": {
+        "source": {
+            "Source Language": "code"
+        },
+        "target": {
+            "Target Language": "code"
+        }
+    },
+    "request": {
+        "url": "https://example.api",
+        "method": "POST",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "data": {
+            "source": "&lt;source&gt;",
+            "target": "&lt;target&gt;",
+            "text": "&lt;text&gt;"
+        }
+    },
+    "response": "response"
+}</code></pre>
+
+The above data template contains 4 name/value pairs, which will be explained as below. You can update the template as needed.
+
+* `name`: The name of the translation engine displayed on the UI, for example, Bing.
+* `languages`: The language codes supported by the translation engine. The format is `{'Language Name': 'language code'}`. Please refer to the documentation of the translation engine API for details. You can also specify the source language and target language respectively.
+    * `source`: The source language. The format is the same as for languages.
+    * `target`: The target language. The format is the same as for languages.
+* `request`: Request data, including the following name/value pairs:
+    * `url`: The API URL, as specified in the documentation of the translation engine API.
+    * `method`: The request method (optional), with a default value of `GET`.
+    * `headers`: The request header (optional). You can refer to the documentation of the translation engine API for details.
+* `data`: Request data, can be either a JSON object which will be encoded and sent as `application/x-www-form-urlencoded` data or a string which will be sent as is. If you use a string you should also set the `Content-Type` header appropriately, e.g. `Content-Type: application/json`. It includes 3 built-in variables: `<source>`, `<target>`, and `<text>`. `<source>` and `<target>` correspond to the language codes set earlier, and can be ignored if not needed; `<text>` refers to the original text sent to the translation engine, which must be included to save. Please refer to the documentation of the translation engine API for details.
+* `response`: The expression used to parse the response data to obtain the translation text. The response data is included in the `response` variable, which is a __[JSON](https://docs.python.org/3/library/json.html#encoders*and*decoders)__ object (if the response from the translation engine is in JSON format) or an __[Element](https://lxml.de/apidoc/lxml.etree.html#lxml.etree.ElementBase)__ object of lxml (if the response from the translation engine is in XML format).
+
+Once you have completed the data for the custom translation engine, you can click the __[Verify]__ button to check whether the data format is valid, and click the __[Save]__ button to save all the changes.
+
+__[ ChatGPT Prompt ]__
+
+* __For auto detecting source language__: Customize ChatGPT prompt to translate from 'Auto detect' source language
+* __For specifying source language__: Customize ChatGPT prompt to translate from specified source language
+
+__[ Preferred Language ]__
+
+* __Target Language__ [default UI language]：Set the preferred target language.
+
+__[ Network Proxy ]__
+
+* __Enable__ [default unchecked]: Enable network proxy
+* __Host__: IP or domain name
+* __Port__: Range 0-65536
+* __Test__: Test the connectivity of proxy
+
+__[ Cache ]__
+
+* __Enable__ [default checked]: Enable to cache translated content
+* __Clear__: Delete all caches
+
+Enabling the caching function can avoid re-translation of the translated content after request failure or network interruption. You can also check the amount of disk space occupied by the cache here, and click __[Clear]__ button to delete all caches. Note that if a translation job is currently in progress, the __[Clear]__ button will be disabled to use.
+
+__[ Request ]__
+
+* __Concurrency limit__ [Default 1]: The number of concurrent requests.
+* __Attempt times__ [default 3]: The number of times to attempt if failed to request translation engine
+* __Maximum interval__ [default 5 seconds]: The maximum time interval to request translation engine
+
+A single request to translation engine can last up to 300 seconds. After the timeout, it will retry according to the specified attempt times, and the waiting time for each retry will be gradually increased. The request interval will be a random number between 1 and the maximum interval specified.
+
+When using Google Translate API, which is currently available for free, we recommend you to increase the "Maximum Interval" to an appropriate value (more than 5 seconds is recommended) to prevent it from being flagged as abusive behavior, which could lead to translation interruptions or denial of service. For paid translation engines, the "Maximum Interval" can be set to 1.
+
+__[ Log ]__
+
+* __Display translation__ [Default checked]: The translation content will be displayed in real time from the respective log window of the translation job
