@@ -6,9 +6,10 @@ __English__ · [简体中文](https://github.com/bookfere/Ebook-Translator-Calib
 
 * Support languages supported by the selected translation engine (e.g. Google Translate supports 134 languages)
 * Support multiple translation engines, including Google Translate, ChatGPT, and DeepL
-* Support for custom translation engines (you can configure to parse response in JSON or XML format)
+* Support custom translation engine (you can configure to parse the response in JSON or XML format)
 * Support all ebook formats supported by Calibre (48 input formats, 20 output formats)
-* Support to translate more than one ebooks. The translation process of each book is carried out simultaneously without affecting one another
+* Support to translate more than one ebooks. The translation process of each book is carried out simultaneously without affecting one another (Batch Translation Mode)
+* Support to edit translation result before outputting the ebook (Advanced Translation Mode)
 * Support caching translated content, with no need to re-translate after request failure or network interruption
 * Provide a large number of customization settings, such as saving translated ebooks to Calibre library or designated location
 
@@ -43,63 +44,32 @@ If the "Translate Book" plugin is not showing up on Calibre menu, you need to ad
 ## Usage
 
 1. Select the ebook(s), and click the plugin icon "Translate Book".
-2. Select the Target Language (and Output Format if needed).
-3. Click __[TRANSLATE]__ button.
+2. Choose the translation Mode from __[Batch Translation]__ (simple & support to translate more than one book) and  __[Advanced Translation]__ (with more control on translation content).
 
-After that, you can check the translation process by clicking "Jobs" at the bottom right. Double clicking the job item, you can check the real-time translation log from the window it prompts.
+__[ Batch Translation ]__
+
+3. Select the Target Language (and Output Format if needed).
+4. Click __[TRANSLATE]__ button.
+5. After that, you can check the translation process by clicking "Jobs" at the bottom right. Double clicking the job item, you can check the real-time translation log from the window it prompts.
+
+__[Advanced Translation]__
+
+3. Select the Input Format and Target Language if needed, and click __[START]__.
+4. Customize to delete or translate each original paragraph by highlighting to click __[Delete]__ or __[Translate Selected]__ button respectively.
+5. If no more customization needed, click __[Translate All]__ button to translate the whole ebook.
+6. After translation completed, click __[Output]__ button at the top right. The output process will be taken over by Calibre Jobs.
 
 ---
 
 ## Settings
 
-You can customize the plugin through "Content" and "Setting" panels.
+You can customize the plugin through "General", "Engine" and "Content" panels.
 
-### Content
+### General
 
-__[ Translation Position ]__
-
-* __Add after original__ [default]: Add the translation text after original text
-* __Add before original__: Add the translation text before original text
-* __Add without original__: Add the translation text and delete original text
-
-__[ Translation Color ]__
-
-* __Color Value__: CSS color value, e.g., #666666, grey, rgb(80, 80, 80)
-
-You can click the __[Select]__ button to select a color from color palette, or enter the color value manually. Please refer to "__[color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)__" on MDN documentation for details. If left blank no customized color will be applied.
-
-__[ Merge to Translate ]__
-
-* __Enable__ [default unchecked]: Enable to merge to translate
-
-You can specify the number of characters to translate at one time, default value is 2000.
-
-__[ Translation Glossary ]__
-
-* __Enable__ [default unchecked]: Enable to use the selected translation glossary file
-
-A translation glossary serves to define precise translations for particular terms and to direct the translation engine to exclude specific terms from translation.
-
-The glossary file is a plain text file with extension .txt. It has the following format: if a term requires a specific translation, it is presented as a pair of two lines, the first one with the original term and the second one with its translation; If a term needs to be ignored in translation, it is presented as a single line per term. The groups of terms are separated by a blank line.
-
-<pre>La Torre Eiffel
-The Eiffel Tower
-
-La Estatua de la Libertad</pre>
-
-__[ Ignore Paragraph ]__
-
-* Mode
-    * __Normal__ [default]: Exclude paragraph by keyword (one keyword per line)
-    * __Normal (case-sensitive)__: Exclude paragraph by case-sensitive keyword (one keyword per line)
-    * __Regular Expression__: Exclude paragraph by Regular Expression rule (one rule per line)
-* Scope
-    * __Text only__ [default]: Matches only the text
-    * __HTML element__: Matches the entire HTML element
-
-For regular expression syntax, please refer to "__[Regular Expression Syntax](https://docs.python.org/3/library/re.html#regular-expression-syntax)__" on Python documentation.
-
-### Setting
+__[ Preferred Mode ]__
+* Advanced Translation: You can customize the translation content by: 1) deleting unwanted paragraphs; 2) translating paragraph using specific engine or into specific language; 3) editing the translation result.
+* Batch Translation: Simple and support to translate more than one ebook.
 
 __[ Output Path ]__
 
@@ -107,6 +77,49 @@ __[ Output Path ]__
 * __Path__: After the ebook is translated, it will be stored in specified directory
 
 Why can't I find the translated ebooks? On Windows, there is a feature called "__[Storage Sense](https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5#ID0EBD=Windows_11)__" that may cause this problem, as it automatically cleans up temporary files of long-running programs. You can try turning it off or specifying a directory to store temporary files for Calibre using its environment variable `CALIBRE_TEMP_DIR`.
+
+__[ Preferred Format ]__
+
+* Input Format [default EPUB]: Set the preferred input format for ebook.
+* Output Format [default EPUB]: Set the preferred output format for ebook.
+
+__[ Merge to Translate ]__
+
+* __Enable__ [default unchecked]: Enable to merge to translate
+
+You can specify the number of characters to translate at one time, default value is 2000.
+
+__[ HTTP Proxy ]__
+
+* __Enable__ [default unchecked]: Enable network proxy
+* __Host__: IP or domain name
+* __Port__: Range 0-65536
+* __Test__: Test the connectivity of proxy
+
+__[ HTTP Request ]__
+
+* __Concurrency limit__ [default 1]: The number of concurrent requests.
+* __Attempt times__ [default 3]: The number of times to attempt if failed to request translation engine
+* __Maximum interval__ [default 5 seconds]: The maximum time interval to request translation engine
+* __Timeout__ [default 30 seconds]: The timeout for single request to translation engine
+
+A single request to translation engine can last up to the specified timeout seconds. After the timeout, it will retry according to the specified attempt times, and the waiting time for each retry will be gradually increased. The request interval will be a random number between 1 and the maximum interval specified.
+
+When using Google Translate API, which is currently available for free, we recommend you to increase the "Maximum Interval" to an appropriate value (more than 5 seconds is recommended) to prevent it from being flagged as abusive behavior, which could lead to translation interruptions or denial of service. For paid translation engines, the "Maximum Interval" can be set to 1.
+
+__[ Cache ]__
+
+* __Enable__ [default checked]: Enable to cache translated content
+* __Clear__: Delete all caches
+* __Reveal__: Open the cache folder
+
+Enabling the caching function can avoid re-translation of the translated content after request failure or network interruption. You can also check the amount of disk space occupied by the cache here, and click __[Clear]__ button to delete all caches. Note that if a translation job is currently in progress, the __[Clear]__ button will be disabled to use.
+
+__[ Log ]__
+
+* __Show translation__ [Default checked]: The translation content will be displayed in real time from the respective log window of the translation job
+
+### Engine
 
 __[ Translation Engine ]__
 
@@ -173,42 +186,61 @@ The above data template contains 4 name/value pairs, which will be explained as 
 
 Once you have completed the data for the custom translation engine, you can click the __[Verify]__ button to check whether the data format is valid, and click the __[Save]__ button to save all the changes.
 
-__[ ChatGPT Prompt ]__
-
-* __For auto detecting source language__: Customize ChatGPT prompt to translate from 'Auto detect' source language
-* __For specifying source language__: Customize ChatGPT prompt to translate from specified source language
-
 __[ Preferred Language ]__
 
-* __Target Language__ [default UI language]：Set the preferred target language.
+* __Source Language__ [default Auto detect]: Set the preferred source language.
+* __Target Language__ [default UI language]: Set the preferred target language.
 
-__[ Network Proxy ]__
+__[ Tune ChatGPT ]__
 
-* __Enable__ [default unchecked]: Enable network proxy
-* __Host__: IP or domain name
-* __Port__: Range 0-65536
-* __Test__: Test the connectivity of proxy
+* __Prompt__: Customize the ChatGPT prompt for translation work
+* __Endpoint__: 
+* __Model__: 
+* __Sampling__: 
+* __Stream__: 
 
-__[ Cache ]__
+### Content
 
-* __Enable__ [default checked]: Enable to cache translated content
-* __Clear__: Delete all caches
+__[ Translation Position ]__
 
-Enabling the caching function can avoid re-translation of the translated content after request failure or network interruption. You can also check the amount of disk space occupied by the cache here, and click __[Clear]__ button to delete all caches. Note that if a translation job is currently in progress, the __[Clear]__ button will be disabled to use.
+* __Add after original__ [default]: Add the translation text after original text
+* __Add before original__: Add the translation text before original text
+* __Add without original__: Add the translation text and delete original text
 
-__[ Request ]__
+__[ Translation Color ]__
 
-* __Concurrency limit__ [Default 1]: The number of concurrent requests.
-* __Attempt times__ [default 3]: The number of times to attempt if failed to request translation engine
-* __Maximum interval__ [default 5 seconds]: The maximum time interval to request translation engine
+* __Color Value__: CSS color value, e.g., #666666, grey, rgb(80, 80, 80)
 
-A single request to translation engine can last up to 300 seconds. After the timeout, it will retry according to the specified attempt times, and the waiting time for each retry will be gradually increased. The request interval will be a random number between 1 and the maximum interval specified.
+You can click the __[Select]__ button to select a color from color palette, or enter the color value manually. Please refer to "__[color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)__" on MDN documentation for details. If left blank no customized color will be applied.
 
-When using Google Translate API, which is currently available for free, we recommend you to increase the "Maximum Interval" to an appropriate value (more than 5 seconds is recommended) to prevent it from being flagged as abusive behavior, which could lead to translation interruptions or denial of service. For paid translation engines, the "Maximum Interval" can be set to 1.
+__[ Translation Glossary ]__
 
-__[ Log ]__
+* __Enable__ [default unchecked]: Enable to use the selected translation glossary file
 
-* __Display translation__ [Default checked]: The translation content will be displayed in real time from the respective log window of the translation job
+A translation glossary serves to define precise translations for particular terms and to direct the translation engine to exclude specific terms from translation.
+
+The glossary file is a plain text file with extension .txt. It has the following format: if a term requires a specific translation, it is presented as a pair of two lines, the first one with the original term and the second one with its translation; If a term needs to be ignored in translation, it is presented as a single line per term. The groups of terms are separated by a blank line.
+
+<pre>La Torre Eiffel
+The Eiffel Tower
+
+La Estatua de la Libertad</pre>
+
+__[ Ignore Paragraph ]__
+
+* Scope
+    * __Text only__ [default]: Matches only the text
+    * __HTML element__: Matches the entire HTML element
+* Mode
+    * __Normal__ [default]: Exclude paragraph by keyword (one keyword per line)
+    * __Normal (case-sensitive)__: Exclude paragraph by case-sensitive keyword (one keyword per line)
+    * __Regular Expression__: Exclude paragraph by Regular Expression rule (one rule per line)
+
+For regular expression syntax, please refer to "__[Regular Expression Syntax](https://docs.python.org/3/library/re.html#regular-expression-syntax)__" on Python documentation.
+
+__[ Ignore Element ]__
+
+CSS selector to exclude elements. One rule per line. e.g. table, table #report, table .list
 
 ---
 
