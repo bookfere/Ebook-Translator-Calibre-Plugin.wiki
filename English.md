@@ -48,8 +48,9 @@ __[Advanced Translation]__
 1. Select the ebook, and click the plugin icon "Translate Book".
 2. Choose the translation Mode __[Advanced Translation]__.
 3. Select the Input Format and Target Language if needed, and click __[START]__.
-4. In Advanced Translation UI, you can:
-    * delete or translate the selected paragraph by clicking __[Delete]__ or __[Translate Selected]__ button respectively
+4. Click __[Delete]__ button to delete the selected paragraph if no need to translate.
+5. Translate the ebook by either ways below:
+    * click __[Translate Selected]__ button to translate the selected paragraph.
     * click __[Translate All]__ button to translate the whole ebook.
 6. After translation completed, click __[Output]__ button at the top right. The output process will be taken over by Calibre Jobs.
 
