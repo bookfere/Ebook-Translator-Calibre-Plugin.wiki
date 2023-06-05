@@ -233,7 +233,7 @@ La Estatua de la Libertad</pre>
 
 __[ Ignore Element ]__
 
-CSS selector to exclude elements. One rule per line. e.g. table, table#report, table.list
+__[CSS selector](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ to exclude elements. One rule per line. e.g. table, table#report, table.list
 
 __[ Ignore Paragraph ]__
 
