@@ -195,11 +195,15 @@ __[ Preferred Language ]__
 
 __[ Tune ChatGPT ]__
 
-* __Prompt__: Customize the ChatGPT prompt for translation work
-* __Endpoint__: 
-* __Model__: 
-* __Sampling__: 
-* __Stream__: 
+* __Prompt__: Customize the ChatGPT prompt to do the translation work
+* __Endpoint__: The url that provided by ChatGPT API
+* __Model__: Select the model from different capabilities and price points
+* __Sampling__: Choose to use specific temperature or top_p of OpenAI API
+* __Stream__: Check to enable streaming text like in ChatGPT
+
+More details:
+    * https://platform.openai.com/docs/api-reference/completions
+    * https://learn.microsoft.com/en-us/azure/cognitive-services/openai/reference#chat-completions
 
 ### Content
 
