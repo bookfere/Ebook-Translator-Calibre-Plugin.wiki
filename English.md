@@ -240,7 +240,7 @@ For regular expression syntax, please refer to "__[Regular Expression Syntax](ht
 
 __[ Ignore Element ]__
 
-CSS selector to exclude elements. One rule per line. e.g. table, table #report, table .list
+CSS selector to exclude elements. One rule per line. e.g. table, table#report, table.list
 
 ---
 
