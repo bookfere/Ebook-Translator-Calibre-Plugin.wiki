@@ -43,14 +43,6 @@ If the "Translate Book" plugin is not showing up on Calibre menu, you need to ad
 
 ## Usage
 
-__[ Batch Translation ]__
-
-1. Select the ebook(s), and click the plugin icon "Translate Book".
-2. Choose the translation Mode __[Batch Translation]__.
-3. Select the Target Language (and Output Format if needed).
-4. Click __[TRANSLATE]__ button.
-5. After that, you can check the translation process by clicking "Jobs" at the bottom right. Double clicking the job item, you can check the real-time translation log from the window it prompts.
-
 __[Advanced Translation]__
 
 1. Select the ebook(s), and click the plugin icon "Translate Book".
@@ -60,6 +52,14 @@ __[Advanced Translation]__
     * highlight to delete or translate selected paragraph by clicking __[Delete]__ or __[Translate Selected]__ button respectively
     * click __[Translate All]__ button to translate the whole ebook.
 6. After translation completed, click __[Output]__ button at the top right. The output process will be taken over by Calibre Jobs.
+
+__[ Batch Translation ]__
+
+1. Select the ebook(s), and click the plugin icon "Translate Book".
+2. Choose the translation Mode __[Batch Translation]__.
+3. Select the Target Language (and Output Format if needed).
+4. Click __[TRANSLATE]__ button.
+5. After that, you can check the translation process by clicking "Jobs" at the bottom right. Double clicking the job item, you can check the real-time translation log from the window it prompts.
 
 ---
 
