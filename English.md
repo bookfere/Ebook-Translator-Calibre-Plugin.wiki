@@ -129,7 +129,8 @@ __[ Translation Engine ]__
 * __Google (Free)__ [default]: Free translation engine
 * __Google (Basic)__: API key or JSON key file required ([obtain](https://console.cloud.google.com/apis/credentials))
 * __Google (Advanced)__: Project ID and JSON key file required ([obtain](https://console.cloud.google.com/apis/credentials))
-* __ChatGPT__: API key required ([obtain](https://platform.openai.com/account/api-keys))
+* __ChatGPT (OpenAI)__: API key required ([obtain](https://platform.openai.com/account/api-keys))
+* __ChatGPT (Azure)__: API key required ([obtain](https://azure.microsoft.com/en-us/free/))
 * __DeepL__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
 * __DeepL (Pro)__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
 * __DeepL (Free)__: Free translation engine (unstable)
