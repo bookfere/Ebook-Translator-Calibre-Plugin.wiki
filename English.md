@@ -53,8 +53,8 @@ __[Advanced Translation]__
 5. Translate the ebook by either ways below:
     * click __[Translate Selected]__ button to translate the selected paragraph.
     * click __[Translate All]__ button to translate the whole ebook.
-6. On "Review" area at right, edit the translation result at bottom and click __[SAVE]__ if you need to modify the text. (Optional)
-7. After translation completed, click __[Output]__ button at the top right. The output process will be taken over by Calibre Jobs.
+6. After translation completed, check the "Review" area at right, edit the translation result at bottom and click __[SAVE]__ if you need to modify the text. (Optional)
+7. Click __[Output]__ button at the top right. The output process will be taken over by Calibre Jobs.
 
 __[ Batch Translation ]__
 
