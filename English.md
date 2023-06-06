@@ -4,13 +4,13 @@ __English__ · [简体中文](https://github.com/bookfere/Ebook-Translator-Calib
 
 ## Features
 
-* Support both "Advanced Translation" and "Batch Translation" modes for different situation usages.
+* Support both "Advanced Mode" and "Batch Mode" for different situation usages.
 * Support languages supported by the selected translation engine (e.g. Google Translate supports 134 languages)
 * Support multiple translation engines, including Google Translate, ChatGPT, and DeepL
 * Support custom translation engine (you can configure to parse the response in JSON or XML format)
 * Support all ebook formats supported by Calibre (48 input formats, 20 output formats)
-* Support to translate more than one ebooks (Batch Translation Mode). The translation process of each book is carried out simultaneously without affecting one another 
-* Support to review and edit translation result before outputting to ebook file (Advanced Translation Mode)
+* Support to translate more than one ebooks (Batch Mode). The translation process of each book is carried out simultaneously without affecting one another 
+* Support to review and edit translation result before outputting to ebook file (Advanced Mode)
 * Support caching translated content, with no need to re-translate after request failure or network interruption
 * Provide a large number of customization settings, such as saving translated ebooks to Calibre library or designated location
 
@@ -44,10 +44,10 @@ If the "Translate Book" plugin is not showing up on Calibre menu, you need to ad
 
 ## Usage
 
-__[Advanced Translation]__
+__[Advanced Mode]__
 
-1. Select the ebook and click the plugin icon "Translate Book", or select "Advanced Translation" from the drop-down icon beside it.
-2. Choose the translation Mode __[Advanced Translation]__. (First time launch)
+1. Select the ebook and click the plugin icon "Translate Book", or select "Advanced Mode" from the drop-down icon beside it.
+2. Choose the translation Mode __[Advanced Mode]__. (First time launch)
 3. Select the Input Format and Target Language if needed, and click __[START]__.
 4. Click __[Delete]__ button to delete the selected paragraph if you don't need to translate it. (Optional)
 5. Translate the ebook by either ways below:
@@ -56,10 +56,10 @@ __[Advanced Translation]__
 6. After translation completed, check the "Review" area at right, edit the translation result at bottom and click __[SAVE]__ if you need to modify the text. (Optional)
 7. Click __[Output]__ button at the top right to save the ebook. The output process will be taken over by Calibre Jobs.
 
-__[ Batch Translation ]__
+__[ Batch Mode ]__
 
-1. Select the ebook(s) and click the plugin icon "Translate Book", or select "Batch Translation" from the drop-down icon beside it.
-2. Choose the translation Mode __[Batch Translation]__. (First time launch)
+1. Select the ebook(s) and click the plugin icon "Translate Book", or select "Batch Mode" from the drop-down icon beside it.
+2. Choose the translation Mode __[Batch Mode]__. (First time launch)
 3. Select the Target Language (and Output Format if needed).
 4. Click __[TRANSLATE]__ button.
 
@@ -74,8 +74,8 @@ You can customize the plugin through "General", "Engine" and "Content" panels.
 ### General
 
 __[ Preferred Mode ]__
-* Advanced Translation: This mode provides additional options for the translation process, allowing for more control and customization.
-* Batch Translation: This mode allows users to translate multiple ebooks at one time, streamlining the translation process and saving time.
+* Advanced Mode: This mode provides additional options for the translation process, allowing for more control and customization.
+* Batch Mode: This mode allows users to translate multiple ebooks at one time, streamlining the translation process and saving time.
 
 __[ Output Path ]__
 
