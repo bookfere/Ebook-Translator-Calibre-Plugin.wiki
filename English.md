@@ -4,7 +4,7 @@ __English__ · [简体中文](https://github.com/bookfere/Ebook-Translator-Calib
 
 ## Features
 
-* Support both "Advanced Translation" and "Batch Translation" mode for different situation usages.
+* Support both "Advanced Translation" and "Batch Translation" modes for different situation usages.
 * Support languages supported by the selected translation engine (e.g. Google Translate supports 134 languages)
 * Support multiple translation engines, including Google Translate, ChatGPT, and DeepL
 * Support custom translation engine (you can configure to parse the response in JSON or XML format)
