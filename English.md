@@ -49,7 +49,7 @@ __[Advanced Translation]__
 1. Select the ebook, and click the plugin icon "Translate Book".
 2. Choose the translation Mode __[Advanced Translation]__.
 3. Select the Input Format and Target Language if needed, and click __[START]__.
-4. Click __[Delete]__ button to delete the selected paragraph if no need to translate. (Optional)
+4. Click __[Delete]__ button to delete the selected paragraph if you don't need to translate it. (Optional)
 5. Translate the ebook by either ways below:
     * click __[Translate Selected]__ button to translate the selected paragraph.
     * click __[Translate All]__ button to translate the whole ebook.
