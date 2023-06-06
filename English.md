@@ -47,7 +47,7 @@ If the "Translate Book" plugin is not showing up on Calibre menu, you need to ad
 __[Advanced Translation]__
 
 1. Select the ebook and click the plugin icon "Translate Book", or select "Advanced Translation" from the drop-down icon beside it.
-2. Choose the translation Mode __[Advanced Translation]__ (First time launch).
+2. Choose the translation Mode __[Advanced Translation]__. (First time launch)
 3. Select the Input Format and Target Language if needed, and click __[START]__.
 4. Click __[Delete]__ button to delete the selected paragraph if you don't need to translate it. (Optional)
 5. Translate the ebook by either ways below:
