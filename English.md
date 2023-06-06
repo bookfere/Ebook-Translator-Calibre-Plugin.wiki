@@ -62,7 +62,8 @@ __[ Batch Translation ]__
 2. Choose the translation Mode __[Batch Translation]__. (First time launch)
 3. Select the Target Language (and Output Format if needed).
 4. Click __[TRANSLATE]__ button.
-5. After that, you can check the translation process by clicking "Jobs" at the bottom right. Double clicking the job item, you can check the real-time translation log from the window it prompts.
+
+After that, you can check the translation process by clicking "Jobs" at the bottom right. Double clicking the job item, you can check the real-time translation log from the window it prompts.
 
 ---
 
