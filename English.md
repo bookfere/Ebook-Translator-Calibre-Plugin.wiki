@@ -86,7 +86,7 @@ Why can't I find the translated ebooks? On Windows, there is a feature called "_
 
 __[ Preferred Format ]__
 
-* Input Format [default EPUB]: Set the preferred input format for ebook.
+* Input Format [default EBOOK SPECIFIC]: Set the preferred input format for ebook.
 * Output Format [default EPUB]: Set the preferred output format for ebook.
 
 __[ Merge to Translate ]__
