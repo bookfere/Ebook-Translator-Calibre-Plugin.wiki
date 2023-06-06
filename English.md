@@ -74,8 +74,8 @@ You can customize the plugin through "General", "Engine" and "Content" panels.
 ### General
 
 __[ Preferred Mode ]__
-* Advanced Translation: In this mode, you can customize the translation content by: 1) deleting unwanted paragraphs; 2) translating paragraph using specific engine or into specific language; 3) editing the translation result.
-* Batch Translation: This mode is simple and support to translate more than one ebook.
+* Advanced Translation: This mode provides additional options for the translation process, allowing for more control and customization.
+* Batch Translation: This mode allows users to translate multiple ebooks at one time, streamlining the translation process and saving time.
 
 __[ Output Path ]__
 
