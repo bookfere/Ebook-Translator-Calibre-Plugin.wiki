@@ -44,22 +44,23 @@ If the "Translate Book" plugin is not showing up on Calibre menu, you need to ad
 
 ## Usage
 
+Due to the fact that you can specify which mode will be launched for the icon button at the first time click, we will use the drop-down approach to launch the specific translation mode.
+
 __[Advanced Mode]__
 
-1. Select the ebook and click the plugin icon "Translate Book", or select "Advanced Mode" from the drop-down icon beside it.
-2. Choose the translation Mode __[Advanced Mode]__. (First time launch)
-3. Select the Input Format and Target Language if needed, and click __[START]__.
-4. Click __[Delete]__ button to delete the selected paragraph if you don't need to translate it. (Optional)
-5. Translate the ebook by either ways below:
+1. Choose the ebook and select "Advanced Mode" from the drop-down icon beside it.
+2. Select the Input Format and Target Language if needed, and click __[START]__.
+3. Click __[Delete]__ button to delete the selected paragraph if you don't need to translate it. (Optional)
+4. Translate the ebook by either ways below:
     * click __[Translate Selected]__ button to translate the selected paragraph.
     * click __[Translate All]__ button to translate the whole ebook.
-6. After translation completed, check the "Review" area at right, edit the translation result at bottom and click __[SAVE]__ if you need to modify the text. (Optional)
-7. Click __[Output]__ button at the top right to save the ebook. The output process will be taken over by Calibre Jobs.
+5. After translation completed, check the "Review" area at right, edit the translation result at bottom and click __[SAVE]__ if you need to modify the text. (Optional)
+6. Click __[Output]__ button at the top right to save the ebook. The output process will be taken over by Calibre Jobs.
 
 __[ Batch Mode ]__
 
-1. Select the ebook(s) and click the plugin icon "Translate Book", or select "Batch Mode" from the drop-down icon beside it.
-2. Choose the translation Mode __[Batch Mode]__. (First time launch)
+1. Choose the ebook(s) and select "Batch Mode" from the drop-down icon beside it.
+2. Modify the eBook title for generating the output filename. (if needed).
 3. Select the Target Language (and Output Format if needed).
 4. Click __[TRANSLATE]__ button.
 
