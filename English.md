@@ -201,7 +201,7 @@ __[ Preferred Language ]__
 __[ Tune ChatGPT ]__
 
 * __Prompt__: Customize the ChatGPT prompt to do the translation work
-* __Endpoint__: The url that provided by ChatGPT API
+* __Endpoint__: The URL that provided by ChatGPT API
 * __Model__: Select the model from different capabilities and price points
 * __Sampling__: Choose to use specific temperature or top_p of OpenAI API
 * __Stream__: Check to enable streaming text like in ChatGPT
