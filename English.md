@@ -47,7 +47,7 @@ If the "Translate Book" plugin is not showing up on Calibre menu, you need to ad
 __[Advanced Mode]__
 
 1. Choose the ebook and use either way to enter "Advanced Mode":
-    * select "Advanced Mode" from the drop-down list of the plugin icon
+    * click "Advanced Mode" from the drop-down list of the plugin icon
     * click the plugin icon button if "Advanced Mode" is your Preferred Mode in General Setting.
 2. Select the Input Format and Target Language if needed, and click __[START]__.
 3. Click __[Delete]__ button to delete the selected paragraph if you don't need to translate it. (Optional)
@@ -60,7 +60,7 @@ __[Advanced Mode]__
 __[ Batch Mode ]__
 
 1. Choose the ebook and use either way to enter "Batch Mode":
-    * select "Batch Mode" from the drop-down list of the plugin icon
+    * click "Batch Mode" from the drop-down list of the plugin icon
     * click the plugin icon button if "Batch Mode" is your Preferred Mode in General Setting.
 2. Modify the eBook title if needed for generating the output filename.
 3. Select the Target Language (and Output Format if needed).
