@@ -255,6 +255,11 @@ __[ Ignore Paragraph ]__
 
 For regular expression syntax, please refer to "__[Regular Expression Syntax](https://docs.python.org/3/library/re.html#regular-expression-syntax)__" on Python documentation.
 
+__[ Ebook Metadata ]__
+
+* __Language__ [default unchecked]: Replace the language in metadata with "Target Language".
+* __Subjects__: Add specified subjects to metadata (One subject per line).
+
 ---
 
 ## License
