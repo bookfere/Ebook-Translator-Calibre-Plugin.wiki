@@ -222,7 +222,7 @@ __[ Translation Position ]__
 
 __[ Translation Color ]__
 
-* __Color Value__: CSS color value, e.g., #666666, grey, rgb(80, 80, 80)
+* __Color Value__: CSS color value, e.g. #666666, grey, rgb(80, 80, 80)
 
 You can click the __[Select]__ button to select a color from color palette, or enter the color value manually. Please refer to "__[color value](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value)__" on MDN documentation for details. If left blank no customized color will be applied.
 
