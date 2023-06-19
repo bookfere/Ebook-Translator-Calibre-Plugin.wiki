@@ -203,7 +203,7 @@ __[ HTTP Request ]__
 
 A single request to translation engine can last up to the specified timeout seconds. After the timeout, it will retry according to the specified attempt times, and the waiting time for each retry will be gradually increased. 
 
-We recommend you to increase the "Interval" to an appropriate value once the translation interruptions with denial of service. 
+We recommend increasing the 'Interval' to an appropriate value when translation interruptions occur with denial of service.
 
 __[ Tune ChatGPT ]__
 
