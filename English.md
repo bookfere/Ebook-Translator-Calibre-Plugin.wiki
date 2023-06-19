@@ -140,12 +140,15 @@ __[ Translation Engine ]__
 * __ChatGPT (Azure)__: API key required ([obtain](https://azure.microsoft.com/en-us/free/))
 * __DeepL__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
 * __DeepL (Pro)__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
-* __DeepL (Free)__: Free translation engine (unstable)
+* __DeepL (Free)__: Free translation engine (may be unstable)
+* __Microsoft Edge (Free): Free translation engine
 * __Youdao__: APP key and secret required ([obtain](https://ai.youdao.com/console/#/app-overview/create-application))
 * __Baidu__: APP id and key required ([obtain](https://api.fanyi.baidu.com/register))
 * __[Custom]__: Customize your own translation engine
 
 Except for Google(Free) and DeepL(Free), who does not require an API key, other built-in translation engines require you to register a corresponding account and pay to obtain an API key.
+
+DeepL (Pro) and DeepL (Free) pertain to the DeepL API plan, distinct from the DeepL plan that includes Advanced and Ultimate options. Consequently, it is not possible to utilize them within the plugin like other CAT tools supported by DeepL.
 
 If you intend to use a JSON key file with the Google translation engine, you will also need to install the __[Google Cloud CLI](https://cloud.google.com/sdk/docs/install-sdk)__ on your operating system and ensure that the `gcloud` command is working properly to log in to your Google account. For more information, please refer to the __[Google Cloud Translate documentation](https://cloud.google.com/translate/docs/setup)__.
 
