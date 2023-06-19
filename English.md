@@ -106,17 +106,6 @@ __[ HTTP Proxy ]__
 * __Port__: Range 0-65536
 * __Test__: Test the connectivity of proxy
 
-__[ HTTP Request ]__
-
-* __Concurrency limit__ [default 1]: The number of concurrent requests.
-* __Attempt times__ [default 3]: The number of times to attempt if failed to request translation engine
-* __Maximum interval__ [default 5 seconds]: The maximum time interval to request translation engine
-* __Timeout__ [default 30 seconds]: The timeout for single request to translation engine
-
-A single request to translation engine can last up to the specified timeout seconds. After the timeout, it will retry according to the specified attempt times, and the waiting time for each retry will be gradually increased. The request interval will be a random number between 1 and the maximum interval specified.
-
-When using Google Translate API, which is currently available for free, we recommend you to increase the "Maximum Interval" to an appropriate value (more than 5 seconds is recommended) to prevent it from being flagged as abusive behavior, which could lead to translation interruptions or denial of service. For paid translation engines, the "Maximum Interval" can be set to 1.
-
 __[ Cache ]__
 
 * __Enable__ [default checked]: Enable to cache translated content
@@ -140,8 +129,8 @@ __[ Translation Engine ]__
 * __ChatGPT (Azure)__: API key required ([obtain](https://azure.microsoft.com/en-us/free/))
 * __DeepL__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
 * __DeepL (Pro)__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
-* __DeepL (Free)__: Free translation engine (may be unstable)
-* __Microsoft Edge (Free): Free translation engine
+* __DeepL (Free)__: Free translation engine
+* __Microsoft Edge (Free)__: Free translation engine
 * __Youdao__: APP key and secret required ([obtain](https://ai.youdao.com/console/#/app-overview/create-application))
 * __Baidu__: APP id and key required ([obtain](https://api.fanyi.baidu.com/register))
 * __[Custom]__: Customize your own translation engine
@@ -204,6 +193,17 @@ __[ Preferred Language ]__
 
 * __Source Language__ [default Auto detect]: Set the preferred source language.
 * __Target Language__ [default UI language]: Set the preferred target language.
+
+__[ HTTP Request ]__
+
+* __Concurrency limit__: The number of concurrent requests.
+* __Attempt times__: The number of times to attempt if failed to request translation engine
+* __Interval (seconds)__: The time interval to request translation engine
+* __Timeout (seconds)__: The timeout for single request to translation engine
+
+A single request to translation engine can last up to the specified timeout seconds. After the timeout, it will retry according to the specified attempt times, and the waiting time for each retry will be gradually increased. 
+
+We recommend you to increase the "Interval" to an appropriate value once the translation interruptions with denial of service. 
 
 __[ Tune ChatGPT ]__
 
