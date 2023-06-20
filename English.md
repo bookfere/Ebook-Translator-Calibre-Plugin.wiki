@@ -242,10 +242,6 @@ The Eiffel Tower
 
 La Estatua de la Libertad</pre>
 
-__[ Ignore Element ]__
-
-__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ to exclude elements. One rule per line. e.g. table, table#report, table.list
-
 __[ Ignore Paragraph ]__
 
 * Scope
@@ -257,6 +253,10 @@ __[ Ignore Paragraph ]__
     * __Regular Expression__: Exclude paragraph by Regular Expression rule (one rule per line)
 
 For regular expression syntax, please refer to "__[Regular Expression Syntax](https://docs.python.org/3/library/re.html#regular-expression-syntax)__" on Python documentation.
+
+__[ Ignore Element ]__
+
+__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ to exclude elements. One rule per line. e.g. table, table#report, table.list
 
 __[ Ebook Metadata ]__
 
