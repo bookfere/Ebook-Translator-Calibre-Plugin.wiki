@@ -97,7 +97,7 @@ __[ Merge to Translate ]__
 
 * __Enable__ [default unchecked]: Enable to merge to translate
 
-You can specify the number of characters to translate at one time, default value is 2000.
+You can specify the number of characters to translate at one time, default value is 1800.
 
 __[ HTTP Proxy ]__
 
