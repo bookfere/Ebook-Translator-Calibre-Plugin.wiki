@@ -59,7 +59,7 @@ __[Advanced Mode]__
 
 __[ Batch Mode ]__
 
-1. Choose the ebook and enter "Batch Mode" via either ways below:
+1. Choose the ebook(s) and enter "Batch Mode" via either ways below:
     * click "Batch Mode" from the drop-down list of the plugin icon
     * click the plugin icon button if "Batch Mode" is your Preferred Mode in General Setting.
 2. Modify the eBook title if needed for generating the output filename.
