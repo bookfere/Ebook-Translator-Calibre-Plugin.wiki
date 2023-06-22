@@ -46,22 +46,22 @@ If the "Translate Book" plugin is not showing up on Calibre menu, you need to ad
 
 __[Advanced Mode]__
 
-1. Choose the ebook and enter "Advanced Mode" via either ways below:
-    * click "Advanced Mode" from the drop-down list of the plugin icon
-    * click the plugin icon button if "Advanced Mode" is your Preferred Mode in General Setting.
+1. Choose the ebook and enter "Advanced Mode" by either:
+    * clicking "Advanced Mode" from the drop-down list of the plugin icon
+    * clicking the plugin icon button if "Advanced Mode" is your Preferred Mode in General Setting.
 2. Select the Input Format and Target Language if needed, and click __[START]__.
 3. Click __[Delete]__ button to delete the selected paragraph if you don't need to translate it. (Optional)
-4. Translate the ebook using either ways below:
-    * click __[Translate Selected]__ button to translate the selected paragraph.
-    * click __[Translate All]__ button to translate the whole ebook.
+4. Translate the ebook by either:
+    * clicking __[Translate Selected]__ button to translate the selected paragraph.
+    * clicking __[Translate All]__ button to translate the whole ebook.
 5. After translation completed, check the "Review" area at right, edit the translation result at bottom and click __[SAVE]__ if you need to modify the text. (Optional)
 6. Click __[Output]__ button at the top right to save the ebook. The output process will be taken over by Calibre Jobs.
 
 __[ Batch Mode ]__
 
-1. Choose the ebook(s) and enter "Batch Mode" via either ways below:
-    * click "Batch Mode" from the drop-down list of the plugin icon
-    * click the plugin icon button if "Batch Mode" is your Preferred Mode in General Setting.
+1. Choose the ebook(s) and enter "Batch Mode" by either:
+    * clicking "Batch Mode" from the drop-down list of the plugin icon
+    * clicking the plugin icon button if "Batch Mode" is your Preferred Mode in General Setting.
 2. Modify the eBook title if needed for generating the output filename.
 3. Select the Target Language (and Output Format if needed).
 4. Click __[TRANSLATE]__ button.
