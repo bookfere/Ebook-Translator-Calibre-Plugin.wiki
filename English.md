@@ -109,10 +109,8 @@ __[ HTTP Proxy ]__
 __[ Cache ]__
 
 * __Enable__ [default checked]: Enable to cache translated content
-* __Clear__: Delete all caches
-* __Reveal__: Open the cache folder
 
-Enabling the caching function can avoid re-translation of the translated content after request failure or network interruption. You can also check the amount of disk space occupied by the cache here, and click __[Clear]__ button to delete all caches. Note that if a translation job is currently in progress, the __[Clear]__ button will be disabled to use.
+You can follow "Manage" link to enter Cache Manager to clear/delete cache or customize the cache path.
 
 __[ Log ]__
 
