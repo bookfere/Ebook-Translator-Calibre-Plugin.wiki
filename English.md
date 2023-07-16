@@ -85,7 +85,7 @@ __[ Cache Path ]__
 
 * __Reveal__: Open the Cache Path
 
-__[ Cache Data List ]__
+__[ Cache Data ]__
 
 * __Clear__: Delete all caches
 
