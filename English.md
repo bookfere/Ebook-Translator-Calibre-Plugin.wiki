@@ -61,12 +61,35 @@ __[ Batch Mode ]__
 
 1. Choose the ebook(s) and enter "Batch Mode" by either:
     * clicking "Batch Mode" from the drop-down list of the plugin icon
-    * clicking the plugin icon button if "Batch Mode" is your Preferred Mode in General Setting.
+    * clicking the plugin icon button if "Batch Mode" is your Preferred Mode in General Setting
 2. Modify the eBook title if needed for generating the output filename.
 3. Select the Target Language (and Output Format if needed).
 4. Click __[TRANSLATE]__ button.
 
 After that, you can check the translation process by clicking "Jobs" at the bottom right. Double clicking the job item, you can check the real-time translation log from the window it prompts.
+
+---
+
+## Cache Manager
+
+You can enter "Cache Manager" window via either ways below:
+
+* Click "Cache" from the drop-down list of the plugin icon
+* Follow "Manage" link from the Cache setting of the plugin
+
+__[ Cache Path ]__
+
+* __Choose__: Specify an empty folder to save all caches of the translated data. After that, not only the old cache files (.db) will be moved to the new path, the future generated caches will be saved here too
+
+* __Reset__: Move all cache files back to the default folder. In future, the translated data will be saved in the default folder
+
+* __Reveal__: Open the Cache Path
+
+__[ Cache Data List ]__
+
+* __Clear__: Delete all caches
+
+* __Delete__: Delete the selected cache file(s)
 
 ---
 
@@ -194,10 +217,11 @@ __[ Preferred Language ]__
 
 __[ HTTP Request ]__
 
-* __Concurrency limit__: The number of concurrent requests.
-* __Attempt times__: The number of times to attempt if failed to request translation engine
-* __Interval (seconds)__: The time interval to request translation engine
-* __Timeout (seconds)__: The timeout for single request to translation engine
+* __Concurrency limit__ [default 1 for ChatGPT & DeepL(Free), default 0 for other engines]: The number of concurrent requests
+* __Interval (seconds)__ [default 20 for ChatGPT, default 1 for DeepL(Free), default 0 for other engines]: The time interval to request translation engine
+* __Attempt times__ [default 3]: The number of times to attempt if failed to request translation engine
+* __Timeout (seconds)__ [default 10]: The timeout for single request to translation engine
+* __Max error count__ [default 10]: After the specified number of error occurs, the translation process will stop. If set to 0, the translation process will not stop but continue until all work is completed
 
 A single request to translation engine can last up to the specified timeout seconds. After the timeout, it will retry according to the specified attempt times, and the waiting time for each retry will be gradually increased. 
 
