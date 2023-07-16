@@ -83,7 +83,7 @@ __[ Cache Path ]__
 
 * __Reset__: Move all cache files back to the default folder. In future, the translated data will be saved in the default folder
 
-* __Reveal__: Open the Cache Path
+* __Reveal__: Open the cache folder
 
 __[ Cache Data ]__
 
