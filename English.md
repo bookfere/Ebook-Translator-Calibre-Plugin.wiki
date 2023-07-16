@@ -112,7 +112,7 @@ __[ Cache ]__
 
 You can follow "Manage" link to enter Cache Manager to clear/delete cache or customize the cache path.
 
-__[ Log ]__
+__[ Job Log ]__
 
 * __Show translation__ [Default checked]: The translation content will be displayed in real time from the respective log window of the translation job
 
