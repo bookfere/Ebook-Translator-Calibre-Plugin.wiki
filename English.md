@@ -217,7 +217,7 @@ __[ Preferred Language ]__
 
 __[ HTTP Request ]__
 
-* __Concurrency limit__ [default 1 for ChatGPT & DeepL(Free), default 0 for other engines]: The number of concurrent requests
+* __Concurrency limit__ [default 1 for ChatGPT & DeepL(Free), default 0 for other engines]: The number of concurrent requests. If set to 0, no limit
 * __Interval (seconds)__ [default 20 for ChatGPT, default 1 for DeepL(Free), default 0 for other engines]: The time interval to request translation engine
 * __Attempt times__ [default 3]: The number of times to attempt if failed to request translation engine
 * __Timeout (seconds)__ [default 10]: The timeout for single request to translation engine
