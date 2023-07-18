@@ -285,7 +285,7 @@ __[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors
 __[ Ebook Metadata ]__
 
 * __Language__ [default unchecked]: Replace the language in metadata with "Target Language".
-* __Subjects__: Add specified subjects to metadata (One subject per line).
+* __Subjects__: Add specified subjects to metadata (one subject per line).
 
 ---
 
