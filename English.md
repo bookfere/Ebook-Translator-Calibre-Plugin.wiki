@@ -75,7 +75,7 @@ After that, you can check the translation process by clicking "Jobs" at the bott
 You can enter "Cache Manager" window via either ways below:
 
 * Click "Cache" from the drop-down list of the plugin icon
-* Follow "Manage" link from the Cache setting of the plugin
+* Follow the "Manage" link from the Cache setting of the plugin
 
 __[ Cache Path ]__
 
@@ -131,7 +131,7 @@ __[ HTTP Proxy ]__
 
 __[ Cache ]__
 
-* __Enable__ [default checked]: Enable to cache translated content
+* __Enable__ [default checked]: Enable to cache the translated content
 
 Enabling the caching function can avoid re-translation of the translated content after request failure or network interruption. You can follow "Manage" link to enter Cache Manager window to clear/delete cache or customize the cache path.
 
