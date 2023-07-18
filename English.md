@@ -133,7 +133,9 @@ __[ Cache ]__
 
 * __Enable__ [default checked]: Enable to cache the translated content
 
-Enabling the caching function can avoid re-translation of the translated content after request failure or network interruption. To clear/delete cache or customize the cache path, you can follow the "Manage" link aside to enter "Cache Manager" window.
+Enabling the caching function can avoid re-translation of the translated content after request failure or network interruption. 
+
+To clear/delete cache or customize the cache path, you can follow the "Manage" link aside to enter "Cache Manager" window.
 
 __[ Job Log ]__
 
