@@ -109,7 +109,7 @@ __[ Output Path ]__
 * __Library__ [default]: After the ebook is translated, it will be placed in Calibre library
 * __Path__: After the ebook is translated, it will be stored in the specified directory
 
-Why can't I find the translated ebooks? On Windows, there is a feature called "__[Storage Sense](https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5#ID0EBD=Windows_11)__" that may cause this problem, as it automatically cleans up temporary files of long-running programs. You can try turning it off or specifying a directory to store temporary files for Calibre using its environment variable `CALIBRE_TEMP_DIR`.
+__Why can't I find the translated ebooks?__ On Windows, there is a feature called "__[Storage Sense](https://support.microsoft.com/en-us/windows/manage-drive-space-with-storage-sense-654f6ada-7bfc-45e5-966b-e24aded96ad5#ID0EBD=Windows_11)__" that may cause this problem, as it automatically cleans up temporary files of long-running programs. You can try turning it off or specifying a directory to store temporary files for Calibre using its environment variable `CALIBRE_TEMP_DIR`.
 
 __[ Preferred Format ]__
 
