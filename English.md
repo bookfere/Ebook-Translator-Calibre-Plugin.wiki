@@ -101,8 +101,8 @@ You can customize the plugin through "General", "Engine" and "Content" panels.
 
 __[ Preferred Mode ]__
 
-* Advanced Mode: This mode provides additional options for the translation process, allowing for more control and customization.
-* Batch Mode: This mode allows users to translate multiple ebooks at one time, streamlining the translation process and saving time.
+* __Advanced Mode__: This mode provides additional options for the translation process, allowing for more control and customization.
+* __Batch Mode__: This mode allows users to translate multiple ebooks at one time, streamlining the translation process and saving time.
 
 __[ Output Path ]__
 
@@ -113,8 +113,8 @@ __Why can't I find the translated ebooks?__ On Windows, there is a feature calle
 
 __[ Preferred Format ]__
 
-* Input Format [default EBOOK SPECIFIC]: Set the preferred input format for ebook
-* Output Format [default EPUB]: Set the preferred output format for ebook
+* __Input Format__ [default EBOOK SPECIFIC]: Set the preferred input format for ebook
+* __Output Format__ [default EPUB]: Set the preferred output format for ebook
 
 __[ Merge to Translate ]__
 
