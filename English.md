@@ -79,7 +79,7 @@ You can enter "Cache Manager" window via either ways below:
 
 __[ Cache Path ]__
 
-* __Choose__: Specify an empty folder to save all caches of the translated data. After that, not only the old cache files (.db) will be moved to the new path, the future generated caches will be saved here too
+* __Choose__: Specify an empty folder to save all caches of the translated data. After that, not only will the old cache files (.db) be moved to the new path, but the future generated caches will also be saved here too
 
 * __Reset__: Move all cache files back to the default folder. In future, the translated data will be saved in the default folder
 
