@@ -12,7 +12,7 @@
         }
     },
     "request": {
-        "url": "https://libretranslate.com/translate",
+        "url": "http://127.0.0.1:5000",
         "method": "POST",
         "headers": {
             "Content-Type": "application/json"
