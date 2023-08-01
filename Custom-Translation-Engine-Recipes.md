@@ -1,6 +1,35 @@
+## LibreTranslate
+
+```json
+{
+    "name": "LibreTranslate",
+    "languages": {
+        "source": {
+            "English": "en"
+        },
+        "target": {
+            "Chinese": "zh-CN"
+        }
+    },
+    "request": {
+        "url": "https://libretranslate.com/translate",
+        "method": "POST",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "data": {
+            "source": "<source>",
+            "target": "<target>",
+            "q": "<text>"
+        }
+    },
+    "response": "response['translatedText']"
+}
+```
+
 ## 彩云小译
 
-```
+```json
 {
     "name": "彩云小译",
     "languages": {
@@ -25,7 +54,7 @@
 
 ## 有道翻译
 
-```
+```json
 {
     "name": "有道翻译",
     "languages": {
