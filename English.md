@@ -50,11 +50,11 @@ __[Advanced Mode]__
     * clicking "Advanced Mode" from the drop-down list of the plugin icon
     * clicking the plugin icon button if "Advanced Mode" is your Preferred Mode in General Setting.
 2. Select the Input Format and Target Language if needed, and click __[START]__.
-3. Click __[Delete]__ button to delete the selected paragraph if you don't need to translate it. (Optional)
+3. [Optional] Click __[Delete]__ button to delete the selected paragraph if you don't need to translate it. 
 4. Translate the ebook by either:
     * clicking __[Translate Selected]__ button to translate the selected paragraph.
     * clicking __[Translate All]__ button to translate the whole ebook.
-5. After translation completed, check the "Review" area at right, edit the translation result at bottom and click __[SAVE]__ if you need to modify the text. (Optional)
+5. [Optional] After translation completed, check the "Review" area at right, edit the translation result at bottom and click __[SAVE]__ if you need to modify the text. 
 6. Click __[Output]__ button at the top right to save the ebook. The output process will be taken over by Calibre Jobs.
 
 __[ Batch Mode ]__
