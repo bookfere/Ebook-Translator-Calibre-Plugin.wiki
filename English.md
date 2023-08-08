@@ -139,7 +139,7 @@ To clear/delete cache or customize the cache path, you can follow the "Manage" l
 
 __[ Job Log ]__
 
-* __Show translation__ [Default checked]: The translation content will be displayed in real time from the respective log window of the translation job
+* __Show translation__ [default checked]: The translation content will be displayed in real time from the respective log window of the translation job
 
 ### Engine
 
