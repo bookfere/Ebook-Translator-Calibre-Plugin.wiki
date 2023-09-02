@@ -23,7 +23,6 @@
 
 * [English](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/English)
 * [简体中文](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/简体中文)
-* [正體中文](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/正體中文)
 
 ---
 
