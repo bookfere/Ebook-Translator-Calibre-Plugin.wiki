@@ -16,7 +16,7 @@
         "method": "POST",
         "headers": {
             "Content-Type": "application/json",
-            "Authorization": "Bearer sk-AAAAAAA",
+            "Authorization": "Bearer sk-xxxxxxxxxxxxxxxxxxxx",
             "User-Agent": "Fill-As-You-Need"
         },
         "data": {
