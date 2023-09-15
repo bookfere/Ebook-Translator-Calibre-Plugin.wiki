@@ -1,3 +1,36 @@
+## ChatGPT
+
+```json
+{
+    "name": "ChatGPT",
+    "languages": {
+        "source": {
+            "English": "en"
+        },
+        "target": {
+            "Chinese": "zh"
+        }
+    },
+    "request": {
+        "url": "https://api.openai.com/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+            "Content-Type": "application/json",
+            "Authorization": "Bearer sk-AAAAAAA",
+            "User-Agent": "Fill-As-You-Need"
+        },
+        "data": {
+            "model": "gpt-3.5-turbo",
+            "messages": [
+                {"role": "system", "content": "Translate the content from <slang> to <tlang>."},
+                {"role": "user", "content": "<text>"}
+            ]
+        }
+    },
+    "response": "response['choices'][0]['message']['content']"
+}
+```
+
 ## LibreTranslate
 
 ```json
