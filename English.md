@@ -1,4 +1,4 @@
-__English__ · [简体中文](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/简体中文) · [正體中文](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/正體中文)
+__English__ · [简体中文](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/wiki/简体中文)
 
 ---
 
@@ -286,9 +286,3 @@ __[ Ebook Metadata ]__
 
 * __Language__ [default unchecked]: Replace the language in metadata with "Target Language".
 * __Subjects__: Add the specified subjects to metadata (one subject per line).
-
----
-
-## License
-
-[GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)
