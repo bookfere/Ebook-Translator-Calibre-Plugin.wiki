@@ -129,7 +129,7 @@ __[ HTTP Proxy ]__
 * __Port__: Range 0-65536
 * __Test__: Test the connectivity of proxy
 
-If your HTTP proxy requires a username or username with a password, you can append this information to the IP or domain followed by `@`, for example, `user@127.0.0.1` or `user:password@127.0.0.1`.
+If your HTTP proxy requires a username or username with a password, you can append this information to the IP or domain followed by @, for example, `user@127.0.0.1` or user:password@127.0.0.1 (using `:` to concatenate username and password).
 
 __[ Cache ]__
 
