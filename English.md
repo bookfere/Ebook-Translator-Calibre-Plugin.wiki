@@ -28,15 +28,9 @@ __[ Install from Calibre ]__
 
 __[ Load from file ]__
 
-1. Download the plugin zip file from __[releases page](https://github.com/bookfere/Ebook-Translator-Calibre-Plugin/releases)__.
+1. Download the plugin zip file from __[https://translator.bookfere.com](https://translator.bookfere.com)__ (you can either choose __Stable Version__ or __Rolling Version__).
 2. Click Calibre Menu __[Preference... → Plug-ins → Load plug-in from file]__, and choose the zip file you downloaded.
 3. Reboot Calibre.
-
-If you want to install the latest plugin, run the following commands to download the latest plugin file from GitHub repository:
-
-<pre><code>git clone https://github.com/bookfere/Ebook-Translator-Calibre-Plugin.git
-cd Ebook-Translator-Calibre-Plugin
-git archive --format zip --output ../Ebook-Translator-Calibre-Plugin.zip master</code></pre>
 
 If the "Translate Book" plugin is not showing up on Calibre menu, you need to add it from __[Preference... → Toolbars & menus]__, choose __[The main toolbar]__, find the plugin and click __[>]__, and __[Apply]__.
 
