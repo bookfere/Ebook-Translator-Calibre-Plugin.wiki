@@ -85,10 +85,6 @@ __[ Cache Data ]__
 
 * __Delete__: Delete the selected cache file(s)
 
-__[ Search Paths ]__
-
-One path per line. This plugin will search for external programs using these paths.
-
 ---
 
 ## Settings
@@ -140,6 +136,10 @@ To clear/delete cache or customize the cache path, you can follow the "Manage" l
 __[ Job Log ]__
 
 * __Show translation__ [default checked]: The translation content will be displayed in real time from the respective log window of the translation job
+
+__[ Search Paths ]__
+
+One path per line. This plugin will search for external programs using these paths.
 
 ### Engine
 
