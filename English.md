@@ -85,6 +85,10 @@ __[ Cache Data ]__
 
 * __Delete__: Delete the selected cache file(s)
 
+__[ Search Paths ]__
+
+One path per line. This plugin will search for external programs using these paths.
+
 ---
 
 ## Settings
