@@ -142,8 +142,9 @@ __[ Job Log ]__
 __[ Translation Engine ]__
 
 * __Google (Free)__ [default]: Free translation engine
-* __Google (Basic)__: API key or JSON key file required ([obtain](https://console.cloud.google.com/apis/credentials))
-* __Google (Advanced)__: Project ID and JSON key file required ([obtain](https://console.cloud.google.com/apis/credentials))
+* __Google (Basic)__: API key required ([obtain](https://console.cloud.google.com/apis/credentials))
+* __Google (Basic) ADC__: Set up ADC required ([instruction](https://cloud.google.com/docs/authentication/provide-credentials-adc))
+* __Google (Advanced) ADC__: Set up ADC required ([instruction](https://cloud.google.com/docs/authentication/provide-credentials-adc))
 * __ChatGPT (OpenAI)__: API key required ([obtain](https://platform.openai.com/account/api-keys))
 * __ChatGPT (Azure)__: API key required ([obtain](https://azure.microsoft.com/en-us/free/))
 * __DeepL__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
@@ -158,7 +159,7 @@ Except for Google(Free) and DeepL(Free), who does not require an API key, other 
 
 DeepL (Pro) and DeepL (Free) pertain to the DeepL API plan, distinct from the DeepL plan that includes Advanced and Ultimate options. Consequently, it is not possible to utilize them within the plugin like other CAT tools supported by DeepL.
 
-If you intend to use a JSON key file with the Google translation engine, you will also need to install the __[Google Cloud CLI](https://cloud.google.com/sdk/docs/install-sdk)__ on your operating system and ensure that the `gcloud` command is working properly to log in to your Google account. For more information, please refer to the __[Google Cloud Translate documentation](https://cloud.google.com/translate/docs/setup)__.
+If you intend to use the Basic or Advanced version of Google translation engine with Application Default Credentials (ADC), you have to install the __[Google Cloud CLI](https://cloud.google.com/sdk/docs/install-sdk)__ on your operating system and ensure that the `gcloud` command is working properly. And then [Set up Application Default Credentials](https://cloud.google.com/docs/authentication/provide-credentials-adc). For more information, please refer to the __[Google Cloud Translate documentation](https://cloud.google.com/translate/docs/setup)__.
 
 If you opt for a paid translation engine, we recommend you to refer to its official documentation for pricing rules. For example, ChatGPT uses its official tool, __[Tokenizer](https://platform.openai.com/tokenizer)__, to estimate the number of tokens required to translate a given amount of text in order to provide a cost estimate.
 
