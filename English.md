@@ -8,7 +8,7 @@ __English__ · [简体中文](https://github.com/bookfere/Ebook-Translator-Calib
 * Support languages supported by the selected translation engine (e.g. Google Translate supports 134 languages)
 * Support multiple translation engines, including Google Translate, ChatGPT, and DeepL
 * Support custom translation engine (you can configure to parse the response in JSON or XML format)
-* Support all ebook formats supported by Calibre (48 input formats, 20 output formats)
+* Support all ebook formats supported by Calibre (48 input formats, 20 output formats), as well as additional formats such as .srt
 * Support to translate more than one ebooks (Batch Mode). The translation process of each book is carried out simultaneously without affecting one another 
 * Support to review and edit translation result before outputting to ebook file (Advanced Mode)
 * Support caching translated content, with no need to re-translate after request failure or network interruption
