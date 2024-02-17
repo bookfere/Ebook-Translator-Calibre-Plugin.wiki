@@ -33,7 +33,7 @@
 
 ## Gemini Pro
 
-```
+```json
 {
     "name": "Gemini Pro",
     "languages": {
