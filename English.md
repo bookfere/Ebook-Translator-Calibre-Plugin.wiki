@@ -248,7 +248,7 @@ __[ Tune ChatGPT ]__
 * __Sampling__: Choose to use specific temperature or top_p of OpenAI API
 * __Stream__: Check to enable streaming text like in ChatGPT
 
-For more details, please refer to "__[ChatGPT API reference](https://platform.openai.com/docs/api-reference/completions)__" and "__[Azure OpenAI reference](https://learn.microsoft.com/en-us/azure/cognitive-services/openai/reference#chat-completions)__".
+For more details, please refer to __[ChatGPT API reference](https://platform.openai.com/docs/api-reference/completions)__ and __[Azure OpenAI reference](https://learn.microsoft.com/en-us/azure/cognitive-services/openai/reference#chat-completions)__.
 
 ### Content
 
