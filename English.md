@@ -149,6 +149,7 @@ __[ Translation Engine ]__
 * __Google (Basic)__: API key required ([obtain](https://console.cloud.google.com/apis/credentials))
 * __Google (Basic) ADC__: Set up ADC required ([instruction](https://cloud.google.com/docs/authentication/provide-credentials-adc))
 * __Google (Advanced) ADC__: Set up ADC required ([instruction](https://cloud.google.com/docs/authentication/provide-credentials-adc))
+* __Gemini Pro__: API key required ([obtain](https://aistudio.google.com/app/apikey))
 * __ChatGPT (OpenAI)__: API key required ([obtain](https://platform.openai.com/account/api-keys))
 * __ChatGPT (Azure)__: API key required ([obtain](https://azure.microsoft.com/en-us/free/))
 * __DeepL__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
@@ -230,9 +231,18 @@ A single request to translation engine can last up to the specified timeout seco
 
 We recommend increasing the 'Interval' to an appropriate value when translation interruptions occur with denial of service.
 
+__[ Tune Gemini ]__
+
+* __Prompt__: Customize the prompt to do the translation work
+* __temperature__: Controls the randomness of the output
+* __topP__: The maximum cumulative probability of tokens to consider when sampling
+* __topK__: The maximum number of tokens to consider when sampling
+
+For more details, please refer to __[Gemini Docs](https://ai.google.dev/docs)__ and __[Gemini API reference](https://ai.google.dev/api)__.
+
 __[ Tune ChatGPT ]__
 
-* __Prompt__: Customize the ChatGPT prompt to do the translation work
+* __Prompt__: Customize the prompt to do the translation work
 * __Endpoint__: The URL that provided by ChatGPT API
 * __Model__: Select the model from different capabilities and price points
 * __Sampling__: Choose to use specific temperature or top_p of OpenAI API
