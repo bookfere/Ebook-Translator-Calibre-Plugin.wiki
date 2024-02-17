@@ -31,6 +31,38 @@
 }
 ```
 
+## Gemini Pro
+
+```
+{
+    "name": "Gemini Pro",
+    "languages": {
+        "source": {
+            "English": "English",
+            "German": "German"
+        },
+        "target": {
+            "Chinese": "Chinese",
+            "Japanese": "Japanese"
+        }
+    },
+    "request": {
+        "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key=YOURKEYHERE",
+        "method": "POST",
+        "headers": {
+            "Content-Type": "application/json"
+        },
+        "data": {
+            "contents": [{
+                "role": "user",
+                "parts": [{"text":  "Translate <source> to <target>: <text>."}]
+            }]
+        }
+    },
+    "response": "response['candidates'][0]['content']['parts'][0]['text']"
+}
+```
+
 ## LibreTranslate
 
 ```json
