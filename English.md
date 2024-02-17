@@ -174,7 +174,8 @@ Click the __[Custom]__ button, you will enter the "Custom Translation Engine" in
 
 The data to configure a custom translation engine is in JSON format. Each time you add a new custom translation engine, a data template, as shown below, will be displayed for your reference:
 
-<pre><code>{
+```json
+{
     "name": "New Engine - 36e05",
     "languages": {
         "source": {
@@ -197,7 +198,8 @@ The data to configure a custom translation engine is in JSON format. Each time y
         }
     },
     "response": "response"
-}</code></pre>
+}
+```
 
 The above data template contains 4 name/value pairs, which will be explained as below. You can update the template as needed.
 
