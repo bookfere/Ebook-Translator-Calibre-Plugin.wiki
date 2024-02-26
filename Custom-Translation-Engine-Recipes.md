@@ -1,3 +1,33 @@
+## LLMstudio
+
+```json
+{
+    "name": "LLMstudio",
+    "languages": {
+        "source": {
+            "German": "German",
+            "Japanese": "Japanese"
+        },
+        "target": {
+            "English": "English"
+        }
+    },
+    "request": {
+        "url": "http://localhost:8000/api/engine/chat/{provider}",
+        "method": "POST",
+        "headers": {"Content-Type": "application/json"},
+        "data": {
+            "api_key": "{api_key}",
+            "model": "{model}",
+            "chat_input": "Translate the content from <slang> to <tlang>: <text>",
+        }
+    },
+    "response": "response['chat_output']"
+}
+```
+
+Before using this code snippet, please replace `{provider}`, `{api_key}`, and `{model}` with the [corresponding data](https://docs.llmstudio.ai/api-reference/llm/chat) first.
+
 ## ChatGPT
 
 ```json
@@ -5,10 +35,10 @@
     "name": "ChatGPT",
     "languages": {
         "source": {
-            "English": "en"
+            "English": "English"
         },
         "target": {
-            "Chinese": "zh"
+            "Chinese": "Chinese"
         }
     },
     "request": {
