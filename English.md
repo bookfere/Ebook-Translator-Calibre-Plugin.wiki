@@ -74,15 +74,12 @@ You can enter "Cache Manager" window via either ways below:
 __[ Cache Path ]__
 
 * __Choose__: Specify an empty folder to save all caches of the translated data. After that, not only will the old cache files (.db) be moved to the new path, but the future generated caches will also be saved here too
-
 * __Reset__: Move all cache files back to the default folder. In future, the translated data will be saved in the default folder
-
 * __Reveal__: Open the cache folder
 
 __[ Cache Data ]__
 
 * __Clear__: Delete all caches
-
 * __Delete__: Delete the selected cache file(s)
 
 ---
@@ -227,7 +224,10 @@ __[ HTTP Request ]__
 * __Interval (seconds)__ [default 20 for ChatGPT, 1 for DeepL(Free), 0 for other engines]: The time interval to request translation engine
 * __Attempt times__ [default 3]: The number of times to attempt if failed to request translation engine
 * __Timeout (seconds)__ [default 10]: The timeout for single request to translation engine
-* __Max error count__ [default 10]: After the specified number of error occurs, the translation process will stop. If set to 0, the translation process will not stop but continue until all work is completed
+
+__[ Abor Translation ]__
+
+* [default 10]: The number of consecutive errors to abort translation. After the specified number of error occurs, the translation process will stop. If set to 0, the translation process will not stop but continue until all work is completed
 
 A single request to translation engine can last up to the specified timeout seconds. After the timeout, it will retry according to the specified attempt times, and the waiting time for each retry will be gradually increased. 
 
