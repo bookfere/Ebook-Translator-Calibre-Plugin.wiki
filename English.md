@@ -267,7 +267,11 @@ When you choose the right or left position, you can customize the column gap met
 * __Percentage__ [default 10]: Set the column gap width as a percentage of the horizontal page width.
 * __Space count__ [default 8]: Use the specified number of non-breaking spaces as the column gap.
 
-__[ Translation Color ]__
+__[ Original Text Color ]
+
+* __Color Value__: CSS color value, e.g. #666666, grey, rgb(80, 80, 80)
+
+__[ Translation Txt Color ]__
 
 * __Color Value__: CSS color value, e.g. #666666, grey, rgb(80, 80, 80)
 
