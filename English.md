@@ -8,7 +8,7 @@ __English__ · [简体中文](https://github.com/bookfere/Ebook-Translator-Calib
 * Support languages supported by the selected translation engine (e.g. Google Translate supports 134 languages)
 * Support multiple translation engines, including Google Translate, ChatGPT, Gemini, and DeepL
 * Support custom translation engine (you can configure to parse the response in JSON or XML format)
-* Support all ebook formats supported by Calibre (48 input formats, 20 output formats), as well as additional formats such as .srt
+* Support all ebook formats supported by Calibre (48 input formats, 20 output formats), as well as additional formats such as .srt and .pgn
 * Support to translate more than one ebooks (Batch Mode). The translation process of each book is carried out simultaneously without affecting one another 
 * Support to review and edit translation result before outputting to ebook file (Advanced Mode)
 * Support caching translated content, with no need to re-translate after request failure or network interruption
@@ -256,9 +256,16 @@ For more details, please refer to __[ChatGPT API reference](https://platform.ope
 
 __[ Translation Position ]__
 
-* __Add after original__ [default]: Add the translation text after original text
-* __Add before original__: Add the translation text before original text
-* __Add without original__: Add the translation text and delete original text
+* __Below original__ [default]: Add the translation text after original text
+* __Above original__: Add the translation text before original text
+* __Right to original__: Add the translation text to the right of the original.
+* __Left to original__: Add the translation text to the left of the original.
+* __With no original__: Add the translation text and delete original text
+
+When you choose the right or left position, you can customize the column gap method:
+
+* __Percentage__ [default 10]: Set the column gap width as a percentage of the horizontal page width.
+* __Space count__ [default 8]: Use the specified number of non-breaking spaces as the column gap.
 
 __[ Translation Color ]__
 
@@ -297,5 +304,6 @@ __[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors
 
 __[ Ebook Metadata ]__
 
-* __Language__ [default unchecked]: Replace the language in metadata with "Target Language".
-* __Subjects__: Add the specified subjects to metadata (one subject per line).
+* __Language Mark__ [default unchecked]: Append the target language to the metadata title.
+* __Language Code__ [default unchecked]: Replace the language in metadata with "Target Language".
+* __Append Subjects__: Add the specified subjects to metadata (one subject per line).
