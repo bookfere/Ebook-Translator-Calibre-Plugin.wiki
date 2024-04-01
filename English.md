@@ -258,8 +258,8 @@ __[ Translation Position ]__
 
 * __Below original__ [default]: Add the translation text after original text
 * __Above original__: Add the translation text before original text
-* __Right to original__: Add the translation text to the right of the original.
-* __Left to original__: Add the translation text to the left of the original.
+* __Right to original__: Add the translation text to the right of the original text
+* __Left to original__: Add the translation text to the left of the original text
 * __With no original__: Add the translation text and delete original text
 
 When you choose the right or left position, you can customize the column gap method:
