@@ -225,7 +225,7 @@ __[ HTTP Request ]__
 * __Attempt times__ [default 3]: The number of times to attempt if failed to request translation engine
 * __Timeout (seconds)__ [default 10]: The timeout for single request to translation engine
 
-__[ Abor Translation ]__
+__[ Abort Translation ]__
 
 * [default 10]: The number of consecutive errors to abort translation. After the specified number of error occurs, the translation process will stop. If set to 0, the translation process will not stop but continue until all work is completed
 
