@@ -310,11 +310,11 @@ La Estatua de la Libertad</pre>
 
 __[ Priority Element ]__
 
-__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ to exclude elements. One rule per line. e.g. `section`, `#content`, `div.portion`. Namely, stop futher extraction once elements match these rules.
+__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ for priority elements. One rule per line. e.g. `section`, `#content`, `div.portion`. Namely, stop futher extraction once elements match these rules.
 
 __[ Ignore Element ]__
 
-__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ fir ignoring elements. One rule per line. e.g. `table`, `table#report`, `table.list`. Namely, Do not translate elements that matches these rules.
+__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ for ignoring elements. One rule per line. e.g. `table`, `table#report`, `table.list`. Namely, Do not translate elements that matches these rules.
 
 __[ Ignore Paragraph ]__
 
