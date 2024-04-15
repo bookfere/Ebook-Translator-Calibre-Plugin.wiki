@@ -6,7 +6,7 @@ __English__ · [简体中文](https://github.com/bookfere/Ebook-Translator-Calib
 
 * Support both "Advanced Mode" and "Batch Mode" for different usage situations.
 * Support languages supported by the selected translation engine (e.g. Google Translate supports 134 languages)
-* Support multiple translation engines, including Google Translate, ChatGPT, Gemini, and DeepL
+* Support multiple translation engines, including Google Translate, ChatGPT, Gemini Pro, Claude, DeepL and so on
 * Support custom translation engine (you can configure to parse the response in JSON or XML format)
 * Support all ebook formats supported by Calibre (48 input formats, 20 output formats), as well as additional formats such as .srt and .pgn
 * Support to translate more than one ebooks (Batch Mode). The translation process of each book is carried out simultaneously without affecting one another 
@@ -79,8 +79,10 @@ __[ Cache Path ]__
 
 __[ Cache Data ]__
 
-* __Clear__: Delete all caches
+* __Clear All__: Delete all caches
 * __Delete__: Delete the selected cache file(s)
+
+You can also delete selected cache file(s) via context menu.
 
 ---
 
