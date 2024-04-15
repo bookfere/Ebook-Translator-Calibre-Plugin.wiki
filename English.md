@@ -240,15 +240,6 @@ A single request to translation engine can last up to the specified timeout seco
 
 We recommend increasing the 'Interval' to an appropriate value when translation interruptions occur with denial of service.
 
-__[ Tune Gemini ]__
-
-* __Prompt__: Customize the prompt to do the translation work
-* __temperature__: Controls the randomness of the output
-* __topP__: The maximum cumulative probability of tokens to consider when sampling
-* __topK__: The maximum number of tokens to consider when sampling
-
-For more details, please refer to __[Gemini Docs](https://ai.google.dev/docs)__ and __[Gemini API reference](https://ai.google.dev/api)__.
-
 __[ Tune ChatGPT ]__
 
 * __Prompt__: Customize the prompt to do the translation work
@@ -258,6 +249,26 @@ __[ Tune ChatGPT ]__
 * __Stream__: Check to enable streaming text like in ChatGPT
 
 For more details, please refer to __[ChatGPT API reference](https://platform.openai.com/docs/api-reference/completions)__ and __[Azure OpenAI reference](https://learn.microsoft.com/en-us/azure/cognitive-services/openai/reference#chat-completions)__.
+
+__[ Tune Gemini ]__
+
+* __Prompt__: Customize the prompt to do the translation work
+* __temperature__: Controls the randomness of the output
+* __topP__: The maximum cumulative probability of tokens to consider when sampling
+* __topK__: The maximum number of tokens to consider when sampling
+
+For more details, please refer to __[Gemini Docs](https://ai.google.dev/docs)__ and __[Gemini API reference](https://ai.google.dev/api)__.
+
+__[ Tune Claude ]__
+
+* __Prompt__: Customize the prompt to do the translation work
+* __Endpoint__: The URL that provided by Claude API
+* __Model__: Select the model from different capabilities and price points
+* __temperature__: Controls the randomness of the output
+* __Sampling__: Choose to use specific temperature or top_p of Claude API
+* __Stream__: Check to enable streaming text like in ChatGPT
+
+For more details, please refer to __[Claude API reference](https://docs.anthropic.com/claude/reference).
 
 ### Content
 
