@@ -134,6 +134,10 @@ __[ Job Log ]__
 
 * __Show translation__ [default checked]: The translation content will be displayed in real time from the respective log window of the translation job
 
+__[ Notification ]__
+
+* __Enable__ [default checked]: Enable showing notification once translation was completed.
+
 __[ Search Paths ]__
 
 One path per line. This plugin will search for external programs using these paths.
@@ -290,6 +294,18 @@ The Eiffel Tower
 
 La Estatua de la Libertad</pre>
 
+__[ Priority Element ]__
+
+__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ to exclude elements. One rule per line. e.g. section, #content, div.portion
+
+Stop futher extraction once elements match there rules.
+
+__[ Ignore Element ]__
+
+Do not translate elements that matches there rules.
+
+__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ to exclude elements. One rule per line. e.g. table, table#report, table.list
+
 __[ Ignore Paragraph ]__
 
 * Scope
@@ -302,7 +318,9 @@ __[ Ignore Paragraph ]__
 
 For regular expression syntax, please refer to "__[Regular Expression Syntax](https://docs.python.org/3/library/re.html#regular-expression-syntax)__" on Python documentation.
 
-__[ Ignore Element ]__
+__[ Reserve Element ]__
+
+Keep elements that match there rules for extraction.
 
 __[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ to exclude elements. One rule per line. e.g. table, table#report, table.list
 
