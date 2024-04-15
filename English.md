@@ -150,9 +150,10 @@ __[ Translation Engine ]__
 * __Google (Basic)__: API key required ([obtain](https://console.cloud.google.com/apis/credentials))
 * __Google (Basic) ADC__: Set up ADC required ([instruction](https://cloud.google.com/docs/authentication/provide-credentials-adc))
 * __Google (Advanced) ADC__: Set up ADC required ([instruction](https://cloud.google.com/docs/authentication/provide-credentials-adc))
-* __Gemini Pro__: API key required ([obtain](https://aistudio.google.com/app/apikey))
 * __ChatGPT (OpenAI)__: API key required ([obtain](https://platform.openai.com/account/api-keys))
 * __ChatGPT (Azure)__: API key required ([obtain](https://azure.microsoft.com/en-us/free/))
+* __Gemini Pro__: API key required ([obtain](https://aistudio.google.com/app/apikey))
+* __Claude (Anthropic)__: API key required ([obtain](https://console.anthropic.com/account/keys))
 * __DeepL__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
 * __DeepL (Pro)__: API key required ([obtain](https://www.deepl.com/pro?cta=header-pro-button/))
 * __DeepL (Free)__: Free translation engine
