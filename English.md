@@ -314,7 +314,7 @@ __[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors
 
 __[ Ignore Element ]__
 
-__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ for ignoring elements. One rule per line. e.g. `table`, `table#report`, `table.list`. Namely, Do not translate elements that matches these rules.
+__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ for ignoring elements. One rule per line. e.g. `table`, `table#report`, `table.list`. Namely, Do not translate elements that match these rules.
 
 __[ Ignore Paragraph ]__
 
