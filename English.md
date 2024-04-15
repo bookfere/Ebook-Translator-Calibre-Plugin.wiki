@@ -297,17 +297,15 @@ La Estatua de la Libertad</pre>
 
 __[ Priority Element ]__
 
-__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ to exclude elements. One rule per line. e.g. section, #content, div.portion
-
-Stop futher extraction once elements match there rules.
+__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ to exclude elements. One rule per line. e.g. `section`, `#content`, `div.portion`. Namely, stop futher extraction once elements match these rules.
 
 __[ Ignore Element ]__
 
-Do not translate elements that matches there rules.
-
-__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ to exclude elements. One rule per line. e.g. table, table#report, table.list
+__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ fir ignoring elements. One rule per line. e.g. `table`, `table#report`, `table.list`. Namely, Do not translate elements that matches these rules.
 
 __[ Ignore Paragraph ]__
+
+Do not translate extracted elements that contain these rules.
 
 * Scope
     * __Text only__ [default]: Matches only the text
@@ -321,9 +319,7 @@ For regular expression syntax, please refer to "__[Regular Expression Syntax](ht
 
 __[ Reserve Element ]__
 
-Keep elements that match there rules for extraction.
-
-__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ to exclude elements. One rule per line. e.g. table, table#report, table.list
+__[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)__ for keeping elements. One rule per line. e.g. `table`, `table#report`, `table.list`. Namely, keep elements that match these rules for extraction.
 
 __[ Ebook Metadata ]__
 
