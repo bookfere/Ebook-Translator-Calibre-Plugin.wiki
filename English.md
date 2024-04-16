@@ -318,7 +318,7 @@ __[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors
 
 __[ Ignore Paragraph ]__
 
-Do not translate extracted elements that contain these rules.
+Do not translate extracted elements that match these rules.
 
 * Scope
     * __Text only__ [default]: Matches only the text
