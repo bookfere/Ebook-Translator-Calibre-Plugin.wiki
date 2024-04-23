@@ -1,5 +1,6 @@
 ## Groq
 
+```json
 {
     "name": "Groq",
     "languages": {
@@ -30,6 +31,7 @@
     },
     "response": "response['choices'][0]['message']['content']"
 }
+```
 
 ## LLMstudio
 
