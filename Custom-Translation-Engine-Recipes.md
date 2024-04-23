@@ -1,3 +1,36 @@
+## Groq
+
+{
+    "name": "Groq",
+    "languages": {
+        "source": {
+            "English": "english"
+        },
+        "target": {
+            "French": "french"
+        }
+    },
+    "request": {
+        "url": "https://api.groq.com/openai/v1/chat/completions",
+        "method": "POST",
+        "headers": {
+            "Content-Type": "application/json",
+            "User-Agent": "Ebook Translator",
+            "Authorization": "Bearer gsk_xxxxxxxxxxxxxxxx"
+        },
+        "data": {
+          "messages": [
+            {
+              "role": "user",
+              "content": "Translate the content from <source> to <target>: <text>"
+            }
+          ],
+          "model": "mixtral-8x7b-32768"
+        }
+    },
+    "response": "response['choices'][0]['message']['content']"
+}
+
 ## LLMstudio
 
 ```json
@@ -85,7 +118,7 @@ Before using this code snippet, please replace `{provider}`, `{api_key}`, and `{
         "data": {
             "contents": [{
                 "role": "user",
-                "parts": [{"text":  "Translate <source> to <target>: <text>."}]
+                "parts": [{"text":  "Translate the content from <source> to <target>: <text>."}]
             }]
         }
     },
