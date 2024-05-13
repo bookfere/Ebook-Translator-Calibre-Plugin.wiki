@@ -336,6 +336,7 @@ __[CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors
 
 __[ Ebook Metadata ]__
 
+* __Metadata translation__ [default unchecked]: Translate all of the metadata information.
 * __Language Mark__ [default unchecked]: Append the target language to the metadata title.
 * __Language Code__ [default unchecked]: Replace the language in metadata with "Target Language".
 * __Append Subjects__: Add the specified subjects to metadata (one subject per line).
