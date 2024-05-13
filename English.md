@@ -196,9 +196,9 @@ The data to configure a custom translation engine is in JSON format. Each time y
             "Content-Type": "application/json"
         },
         "data": {
-            "source": "&lt;source&gt;",
-            "target": "&lt;target&gt;",
-            "text": "&lt;text&gt;"
+            "source": "<source>",
+            "target": "<target>",
+            "text": "<text>"
         }
     },
     "response": "response"
