@@ -12,6 +12,7 @@
 ## A Brief Tour
 
 * ▶️ [How to Translate Ebook into a Specified Language by Ebook Translator (A Calibre Plugin)](https://www.youtube.com/watch?v=mNEL0UEMOeU)
+* ▶️ [Como traduzir ebooks Kindle 2024](https://www.youtube.com/watch?v=ragP7kbPGRc)
 
 ## Community Tutorial
 
