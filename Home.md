@@ -11,4 +11,9 @@
 
 ## Brief Tour
 
-[https://www.youtube.com/watch?v=mNEL0UEMOeU](https://www.youtube.com/watch?v=mNEL0UEMOeU)
+* [How to Translate Ebook into a Specified Language by Ebook Translator (A Calibre Plugin)](https://www.youtube.com/watch?v=mNEL0UEMOeU)
+
+## Community Tutorial
+
+* [Translate Ebooks in SECONDS! This Automatic Translator is a GAME CHANGER!](https://www.youtube.com/watch?v=kV_j-Up85Ww)
+* [Aprenda a Traduzir Ebooks com Plugin do Calibre | Mantendo Layout Original](https://www.youtube.com/watch?v=tQWIOA75Tnw)
