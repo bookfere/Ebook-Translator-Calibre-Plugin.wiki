@@ -142,7 +142,7 @@ Before using this code snippet, please replace `{provider}`, `{api_key}`, and `{
         }
     },
     "request": {
-        "url": "http://127.0.0.1:5000",
+        "url": "http://127.0.0.1:5000/translate",
         "method": "POST",
         "headers": {
             "Content-Type": "application/json"
