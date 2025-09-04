@@ -115,14 +115,15 @@ __[ Merge to Translate ]__
 
 You can specify the number of characters to translate at one time, default value is 1800.
 
-__[ HTTP Proxy ]__
+__[ Network Proxy ]__
 
 * __Enable__ [default unchecked]: Enable network proxy
+* __Type__ [default HTTP]: Choose proxy type
 * __Host__: IP or domain name
 * __Port__: Range 0-65536
 * __Test__: Test the connectivity of proxy
 
-If your HTTP proxy requires a username or username with a password, you can append this information to the IP or domain followed by `@`, for example, `username@127.0.0.1` or `username:password@127.0.0.1` (using `:` to concatenate username and password).
+Suppose your HTTP or SOCKS proxy requires a username and password. In that case, you can append this information to the IP or domain followed by `@`, for example, `username@127.0.0.1` or `username:password@127.0.0.1` (using `:` to concatenate username and password).
 
 __[ Cache ]__
 
