@@ -175,6 +175,8 @@ If you opt for a paid translation engine, we recommend you to refer to its offic
 
 You can click the __[Test]__ button to test the selected translation engine. If translation engine provides quota information, it will be displayed at the bottom of Test Translation Engine window.
 
+#### Custom Engine
+
 Click the __[Custom]__ button, you will enter the "Custom Translation Engine" interface, where you can add, delete and configure a translation engine.
 
 The data to configure a custom translation engine is in JSON format. Each time you add a new custom translation engine, a data template, as shown below, will be displayed for your reference:
